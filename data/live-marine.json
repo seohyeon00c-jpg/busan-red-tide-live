@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:44:52.159Z",
+  "generatedAt": "2026-12-18T00:35:16.567Z",
   "collector": "github-actions",
   "mode": "official",
   "areas": [
@@ -114,11 +114,11 @@
       "longitude": 129.0874,
       "cellDensity": null,
       "organism": null,
-      "waterTemperature": 13.772,
+      "waterTemperature": 13.752,
       "chlorophyllA": null,
-      "salinity": 34.304,
-      "dissolvedOxygen": 8.554,
-      "ph": 8.35,
+      "salinity": 34.305,
+      "dissolvedOxygen": 8.538,
+      "ph": 8.36,
       "recentCellGrowth": null,
       "riskScore": null,
       "riskLevel": "산정 불가",
